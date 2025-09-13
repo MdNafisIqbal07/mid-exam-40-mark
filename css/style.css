@@ -1,0 +1,564 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+nav {
+    width: 100%;
+    /* height: 70px; */
+    display: flex;
+    padding: 0 100px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(201, 201, 201);
+    box-shadow: 0 2px 5px rgb(9, 168, 36);
+    }
+    nav>img {
+    width: auto;
+    /* max-height: 100px; */
+    object-fit: contain;
+    object-position: left center;
+}
+nav>ul {
+    flex-grow: 1;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0px;
+    font-size: 16px;
+    color: rgb(6, 0, 6);
+}
+nav>ul>li {
+    position: relative;
+}
+nav>ul li:hover{
+    background-color: rgb(10, 161, 35);
+}
+nav>ul li:hover>a{
+    color: white;
+}
+nav>ul>li a {
+    text-decoration: none;
+    line-height: 60px;
+    color: inherit;
+    display: block;
+    padding: 0 20px;
+}
+.Nexcent{
+    font-size: 30px;
+    font-weight: 700;
+    color: rgb(6, 0, 6);
+    font-family: 'Open Sans', sans-serif;
+    font-weight: bolder;
+}
+nav > ul> button {
+     padding: 12px 20px;
+    margin: 10px;
+    border-width: 0;
+    background-color: #0eb432;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    /* font-weight: bold; */
+    font-size: 16px;
+    transition: 0.5s;
+}
+nav > ul> button:hover {
+    box-shadow: 6px 6px 10px rgb(108, 186, 128);
+}
+
+ .hero{
+    width: auto;
+    display: grid;
+    padding: 0 100px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 100px;
+    margin-bottom: 40px;
+    gap: auto;
+    margin-left: 100px;
+    margin-right: auto;
+    margin-left: 0px;
+    /* margin-right: -400px; */
+    background-color: rgb(230, 245, 233);
+    
+
+}
+.hero> .right {
+    width: 100%;
+    position: relative;
+    margin-bottom: 40px;
+    margin-top: 40px;   
+
+}
+.hero>.right>.Illustration {
+    margin-left: 100px;
+}
+
+.hero> .left {
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    margin-left: 50px;
+}
+.hero> .left>h1 {
+    font-size: 50px;
+    color: rgb(12, 116, 19);
+}
+.hero> .left>button {
+  width: max-content;
+    padding: 14px 24px;
+    border-radius: 5px;
+    border-width: 0px;
+    background-color: rgb(6, 156, 86);
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.hero>.left>button:hover {
+    box-shadow: 6px 6px 10px rgb(15, 203, 62);
+}
+.hero>.Dot{
+    margin-left: 650px;
+    
+}
+
+
+.web >ul{
+    width: 1300px;
+    display: flex;
+    padding: 10px 100px;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.our-client{
+    width: max-content;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.our-client> :first-child{
+    font-size: 30px;
+    color: rgb(6, 0, 6);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.ab{
+    width: 500px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.ab> :first-child{
+    font-size: 30px;
+    color: rgb(6, 0, 6);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.cd{
+    width: 1200px;
+    display: flex;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 50px;
+}
+.cd>div{
+    width: 500px;
+    /* height: 300px; */
+    /* border: 1px solid black; */
+    padding-top: 50px;
+    padding-bottom: 50px;
+    box-shadow: 0 2px 5px rgb(176, 214, 183);
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.cd > div :nth-child(2) {
+    color: black;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+.cd > div:hover{
+    box-shadow: 0 4px 10px rgb(15, 203, 62);
+    cursor: pointer;
+}
+
+.hero1{
+    width: 100%;
+    display: grid;
+    padding: 0 100px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 40px;
+    /* margin-left: auto;
+    margin-right: auto; */
+}
+.hero1> .right>button {
+    width: max-content;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border-width: 0px;
+    background-color: rgb(6, 127, 34);
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.hero1> .right>button:hover {
+    box-shadow: 6px 6px 10px rgb(107, 188, 128);
+}
+
+.hero1> .right {
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    margin-right: 100px;
+}
+.hero1> .left {
+
+     width: 100%;
+    position: relative;
+    margin-bottom: 40px;
+    margin-top: 40px;  
+}
+.hero2{
+    width: 100%;
+    display: grid;
+    padding: 50px 100px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    background-color: rgb(235, 246, 246);
+}
+.hero2>.right {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+     list-style: none;
+}
+
+.hero2> .left :first-child {
+    width: 450px;
+    justify-content: start;
+    /* align-items: center;
+    align-content: center; */
+    color: rgb(6, 127, 34);
+    font-weight: bold;
+    font-size: 30px;
+}
+.hero2>.left{
+    gap: 20px;
+    margin-left: 100px;
+    text-align: start;
+    margin-top: 40px;
+   
+}
+.hero2>.right ul{
+    width: 300px;
+    list-style: none;
+    display: flex; 
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.hero2>.right ul li :nth-child(1){
+    font-weight: bold;
+    font-size: 24px;
+}
+
+
+
+
+.hero3{
+    width: 100%;
+    display: grid;
+    padding: 0 100px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 40px;
+    /* margin-left: auto;
+    margin-right: auto; */
+}
+.hero3> .right>button {
+    width: max-content;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border-width: 0px;
+    background-color: rgb(6, 127, 34);
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.hero3> .right>button:hover {
+    box-shadow: 6px 6px 10px rgb(107, 188, 128);
+}
+
+.hero3> .right {
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    margin-right: 100px;
+}
+.hero3> .left {
+
+     width: 100%;
+    position: relative;
+    margin-bottom: 40px;
+    margin-top: 40px;  
+}
+
+
+.hero4{
+    width: auto;
+    display: grid;
+    padding: 0 100px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 40px;
+    /* margin-left: auto;
+    margin-right: auto; */
+    background-color: rgb(236, 243, 239);
+
+}
+.hero4> .right {
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    margin-right: 100px;
+}
+.hero4> .left {
+     width: 100%;
+    position: relative;
+    margin-bottom: 40px;
+    margin-top: 40px;  
+    margin-left: 100px;
+}
+
+.hero4>.right ul{
+    /* width: 500px; */
+    list-style: none;
+    display: flex; 
+    align-items: center;
+    gap: 20px;
+}
+.hero4>.right p1 {
+    color: rgb(5, 133, 50);
+    font-weight: bold;
+    font-size: 24px;
+}
+.hero4> .right ul button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background-color: transparent;
+    color: #4CAF4F;
+    border: none;
+    outline: none;
+    font-weight: bold;
+    font-size: 18px;
+ }
+
+
+
+
+.text{
+  width: 600px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.text > :first-child{
+    font-size: 30px;
+    color: rgb(6, 0, 6);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+
+.team {
+    width: 80%;
+    margin: 0 175px;
+    margin-bottom: 40px;
+}
+
+.team>.members {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0px;
+    grid-gap: 20px;
+}
+
+.m-card-img img {
+    width: 368px;
+    height: 286px;
+}
+
+.m-card-text {
+    width: 317px;
+    background-color: #F5F7FA;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 8px;
+    position: relative;
+    left: 25px;
+    bottom: 50px;
+    font-weight: bold;
+}
+.m-card-text p {
+    text-align: center;
+    font-size: 16px;
+}
+.m-card-text button {
+    background-color: transparent;
+    color: #4CAF4F;
+    border: none;
+    outline: none;
+    font-weight: bold;
+    font-size: 18px;
+ }
+
+
+
+
+
+
+
+
+
+
+.text2{
+    width: auto;
+    text-align: center;
+    margin-bottom: 0px;
+    background-color: rgb(235, 246, 246);
+    padding: 40px ;
+}
+.text2 p{
+    font-size: 64px;
+    color: rgb(6, 0, 6);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.text2 button{
+ width: max-content;
+    padding: 14px 24px;
+    border-radius: 4px;
+    border-width: 0px;
+    background-color: rgb(6, 156, 86);
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.text2 button:hover {
+    box-shadow: 6px 6px 10px rgb(101, 173, 119);
+}
+
+
+footer{
+    width: 1521px;
+    /* height: 200px; */
+    background-color: rgb(20, 20, 20);
+    color: white;
+    display: grid;
+    padding: 50px 100px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 00px;
+    margin-bottom: 0px;
+    margin-left: auto;
+    margin-right: auto;
+}
+footer .left h5{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+footer .center{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    line-height: 40px;
+}
+.center ul :first-child{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.button{
+    width: 400px;
+    /* height: 200px; */
+    text-align: center;
+    /* border: 1px solid white; */
+    margin-left: auto;
+    margin-right: auto;
+}
+.button p{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+  width: 300px; 
+  padding: 12px;
+  margin: 2px 0; 
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px; 
+  box-sizing: border-box; 
+}
+
+
+input[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; 
+}
+input[type="submit"]:hover {
+  background-color: #45a049; 
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+}
